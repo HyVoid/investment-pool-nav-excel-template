@@ -1,5 +1,3 @@
-[ 🌐 عربي ](README.ar.md) | [ 🇩🇪 Deutsch ](README.de.md) | [ 🇫🇷 Français ](README.fr.md) | [ 🇳🇱 Nederlands ](README.nl.md) | [ 🇪🇸 Español ](README.sp.md) | [ 🇬🇧 English ](README.md)
-
 # Investment Pool Excel Template, Profit Split Calculator & Fund Unitization NAV Spreadsheet
 
 <img width="1079" height="790" alt="Investment Pool Excel Template and Fund Unitization NAV Dashboard showing live share price, partner ownership percentages, and buyout balances" src="https://github.com/user-attachments/assets/38949e33-2c8f-4f28-b36a-a3edd5c3ed4a" />
