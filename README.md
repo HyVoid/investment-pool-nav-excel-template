@@ -38,7 +38,7 @@ The **Fund Unitization & NAV Accounting Workbook** turns mutual-fund share prici
 
 Verify the math and inspect the workbook layout risk-free before purchasing the complete offline `.xlsx` file:
 
-* **Free Interactive Web Simulator:** Test staggered deposits, market gains/losses, and partial member buyouts right in your browser: [**Launch Interactive Investment Pool & NAV Calculator**](https://hyvoid.github.io/investment-pool-nav-excel-template/) *(Mirror: [Cashflow Management Web Demo](https://hyvoid.github.io/Fund-Unitization-NAV-Excel-tool-for-cashflow-management/))*
+* **Free Interactive Web Simulator:** Test staggered deposits, market gains/losses, and partial member buyouts right in your browser: [**Launch Interactive Investment Pool & NAV Calculator**](https://hyvoid.github.io/investment-pool-nav-excel-template/) *(Mirror: [Cashflow Management Web Demo](https://hyvoid.github.io/investment-pool-nav-excel-template/))*
 
 
 ---
