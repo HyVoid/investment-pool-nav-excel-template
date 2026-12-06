@@ -16,7 +16,7 @@ A plug-and-play Microsoft Excel investment pool tracker, shared portfolio profit
 
 [**Get the Complete Excel Workbook (One-Time Purchase · 30-Day Guarantee) →**](https://www.theseusworkshop.com/l/FundUnitizationDashboad?utm_source=github&utm_medium=github_readme&utm_campaign=core_paid&utm_content=readme_hero_cta)
 
-[Try the Free Interactive Browser Simulator](https://hyvoid.github.io/investment-pool-nav-excel-template/) · [Preview the Spreadsheet in Google Sheets](https://docs.google.com/spreadsheets/d/1AxRMltjSOJdG32hhfZTYx5cGpA0_ny-G/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)
+[Try the Free Interactive Browser Simulator](https://hyvoid.github.io/investment-pool-nav-excel-template/)
 
 </div>
 
@@ -39,9 +39,7 @@ The **Fund Unitization & NAV Accounting Workbook** turns mutual-fund share prici
 Verify the math and inspect the workbook layout risk-free before purchasing the complete offline `.xlsx` file:
 
 * **Free Interactive Web Simulator:** Test staggered deposits, market gains/losses, and partial member buyouts right in your browser: [**Launch Interactive Investment Pool & NAV Calculator**](https://hyvoid.github.io/investment-pool-nav-excel-template/) *(Mirror: [Cashflow Management Web Demo](https://hyvoid.github.io/Fund-Unitization-NAV-Excel-tool-for-cashflow-management/))*
-* **Read-Only Spreadsheet Preview:** Explore the tabs, structure, and cap table layout: [**View Spreadsheet Preview on Google Sheets**](https://docs.google.com/spreadsheets/d/1AxRMltjSOJdG32hhfZTYx5cGpA0_ny-G/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)
 
-> **Compatibility Note:** The Google Sheets preview is for visual inspection only and may display `#NAME?` warnings due to Excel-specific dynamic array formulas (`LET`, `LAMBDA`, `XLOOKUP`, `FILTER`). The downloadable `.xlsx` workbook is engineered for **Microsoft Excel Desktop (Microsoft 365 / Excel 2021+, Windows & Mac)** where all formulas run automatically with zero macros.
 
 ---
 
@@ -178,7 +176,7 @@ Stop debugging fragile percentage spreadsheets or overpaying for recurring cloud
 
 We build honest, focused tools so you know exactly what this **Core Edition** covers—and where enterprise customization begins:
 
-* **Excel Version Requirement:** Engineered for **Microsoft Excel Desktop (Microsoft 365 or Excel 2021+, Windows & macOS)** using native dynamic array formulas (`LET`, `LAMBDA`, `XLOOKUP`, `FILTER`) with **zero VBA macros**. *(Not compatible with Excel 2016/2019, Google Sheets, or Apple Numbers for live formula execution.)*
+* **Excel Version Requirement:** Engineered for **Microsoft Excel Desktop (Microsoft 365 or Excel 2021+, Windows & macOS)** using native dynamic array formulas (`LET`, `LAMBDA`, `XLOOKUP`, `FILTER`) with **zero VBA macros**. **
 * **Core Accounting Scope:** Built for clean, time-weighted NAV unitization across subscriptions, redemptions, and mark-to-market P&L. Complex institutional fee waterfalls (GP/LP carried interest, hurdle rates, high-water marks), side-pocket illiquid schedules, and multi-currency FX hedging are intentionally excluded from this base edition to keep the workflow fast and beginner-friendly.
 * **Recommended Pool Scale:** Optimized out of the box for **3 to 20 active participants** logging weekly or monthly cash flows and valuations.
 * **Manual Offline Valuation Input:** Portfolio market values are pasted manually right before deposits/withdrawals to keep your account 100% offline with zero brokerage API dependencies.
